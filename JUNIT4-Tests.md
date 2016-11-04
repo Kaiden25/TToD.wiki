@@ -20,14 +20,14 @@
 In a JUnit Test you can use Asserts to return a sucess or fail Value
 
 **Examle Test:**
-`@Test
+`@Test`
 
-public void getItemSellPrice_returnsValue() {
+`public void getItemSellPrice_returnsValue() {`
 
-  Trader t = new Trader();
+  `Trader t = new Trader();`
 
-  t.Name = "Mike";
+  `t.Name = "Mike";`
 
-  Assert.assertTrue(t.Name == "Mike");
+  `Assert.assertTrue(t.Name == "Mike");`
 
-}`
+`}`
