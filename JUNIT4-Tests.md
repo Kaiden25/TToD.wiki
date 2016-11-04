@@ -17,7 +17,7 @@
 10. Click on OK
 
 #JUNIT4 Tests: How to write a Test Method
-In a JUnit Test you can use Asserts to return a sucess or fail Value
+In a JUnit Test you can use Asserts to return a sucess or fail value
 
 **Examle Test:**
 
