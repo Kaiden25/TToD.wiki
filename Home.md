@@ -3,10 +3,10 @@
 ##This is the Documentation to The Tower of Doom.
 ###The Concept of the Game
 The player enters the fantasy world of the Tower of Doom, where he has to fight his way up
-an 8 floor dungeon called "The Tower of Doom". 
+an **8 floor dungeon** called "The Tower of Doom". 
 
-On every floor he has to fight a horde of enemys, till he gets to the boss. Once the boss is
-beaten, the player can break the seal of the floor and get to the next floor.
+On every floor he has to **fight** a horde of **enemys**, till he gets to the **boss**. Once the boss is
+beaten, the player can **break the seal** of the floor and get to the **next floor**.
 
 There is also a **Village**, in wich the player can **rest**, and **sell/buy items** with the many traders.
 
