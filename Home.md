@@ -14,6 +14,8 @@ Items with the many Traders.
 ###Combat
 The Fight-System is round based. In every Round the player can **attack**, use an **item**, 
 **defend** himself or try to **flee**.
+
+Every Round the player and the enemy do one movement.
 ###Developers
 The Tower of Doom is an Text RPG developed by Michael van der Heide, Enrico Chatelin and Paolo Stieger.
 
