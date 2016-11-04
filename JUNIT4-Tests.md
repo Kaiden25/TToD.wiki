@@ -1,5 +1,5 @@
 #JUNIT4 Tests: How to Create a Test Directory
-1. Create new Directory
+1. Create new Directory (Call it JUnitTests)
 2. Select the new Directory in File -> Project Structures -> Modules 
    3. Mark it as: Tests
    4. Press OK
@@ -12,6 +12,6 @@
    5. Click on "Fix" IF button is shown
 6. Insert Classname "Test..." (TestTrader, etc.)
 7. Leave Superclass blank
-8. Select Destination Package as "JUnit Tests"
+8. Leave Destination Package blank
 9. Select all methods with checkboxes
 10. Click on OK
