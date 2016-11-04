@@ -17,4 +17,4 @@ The Fight-System is round based. In every Round the player can **attack**, use a
 ###Developers
 The Tower of Doom is an Text RPG developed by Michael van der Heide, Enrico Chatelin and Paolo Stieger.
 
-This Project was developed for educational purposes at the [Technical vocational school Zurich (TBZ)](tbz.ch).
+This Project was developed for educational purposes at the [Technical vocational school Zurich (TBZ)](http://tbz.ch/).
