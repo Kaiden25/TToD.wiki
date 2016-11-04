@@ -1,1 +1,1 @@
-#JUNIT4 TEST description
+#JUNIT4 TEST
