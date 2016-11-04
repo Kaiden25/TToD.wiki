@@ -1,4 +1,10 @@
-#JUNIT4 Tests: How to
+#JUNIT4 Tests: How to Create a Test Directory
+1. Create new Directory
+2. Select the new Directory in File -> Project Structures -> Modules 
+   3. Mark it as: Tests
+   4. Press OK
+
+#JUNIT4 Tests: How to Create a Test
 1. Click on Class definition (public class ...)
 2. Press Alt + Enter
 3. Click on "Create Test"
