@@ -11,7 +11,7 @@ beaten, the player can break the seal of the floor and get to the next floor.
 Aside from the Dungeon there is also the Village, in wich the player can rest, and trade
 Items with the many Traders.
 
-###The Fight-System
+###Combat
 The Fight-System is round based. In every Round the player can **attack**, use an **item**, 
 **defend** himself or try to **flee**.
 ###Developers
