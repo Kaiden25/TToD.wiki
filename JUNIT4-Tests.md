@@ -1,10 +1,11 @@
 #JUNIT4 Tests: How to
 1. Click on Class definition (public class ...)
-2. Click on "Create Test"
-3. Select Testing Library "JUnit 4"
-   4. Click on "Fix" IF button is shown
-5. Insert Classname "Test..." (TestTrader, etc.)
-6. Leave Superclass blank
-7. Select Destination Package as "JUnit Tests"
-8. Select all methods with checkboxes
-9. Click on OK
+2. Press Alt + Enter
+3. Click on "Create Test"
+4. Select Testing Library "JUnit 4"
+   5. Click on "Fix" IF button is shown
+6. Insert Classname "Test..." (TestTrader, etc.)
+7. Leave Superclass blank
+8. Select Destination Package as "JUnit Tests"
+9. Select all methods with checkboxes
+10. Click on OK
