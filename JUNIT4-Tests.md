@@ -34,5 +34,6 @@ In a JUnit Test you can use Asserts to return a sucess or fail Value
 `}`
 
 
-*Naming*
+**Naming**
+
 method_test (Example: getTraderName_canSetName)
