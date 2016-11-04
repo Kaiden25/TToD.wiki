@@ -1,0 +1,6 @@
+#Combat
+##Description
+
+##Variables
+
+##Methods
