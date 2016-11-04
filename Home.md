@@ -8,10 +8,10 @@ an **8 floor dungeon** called "The Tower of Doom".
 On every floor he has to **fight** a horde of **enemys**, till he gets to the **boss**. Once the boss is
 beaten, the player can **break the seal** of the floor and get to the **next floor**.
 
-There is also a **Village**, in wich the player can **rest**, and **sell/buy items** with the many traders.
+There is also a **village**, in which the player can **rest**, and **sell/buy items** with the many traders.
 
 ###Combat
-The Fight-System is round based. In every Round the player can **attack**, use an **item**, 
+The Combat-System is round based. In every round the player can **attack**, use an **item**, 
 **defend** himself or try to **flee**.
 
 Every Round the player and the enemy do one movement.
