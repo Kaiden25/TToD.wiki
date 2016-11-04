@@ -1,10 +1,11 @@
-#JUNIT4 Tests: How to Create a Test Directory
+#JUNIT4 Tests
+##How to Create a Test Directory
 1. Create new Directory (Call it JUnitTests)
 2. Select the new Directory in File -> Project Structures -> Modules 
    3. Mark it as: Tests
    4. Press OK
 
-#JUNIT4 Tests: How to Create a Test Class
+##How to Create a Test Class
 1. Click on Class definition (public class ...)
 2. Press Alt + Enter
 3. Click on "Create Test"
@@ -16,7 +17,7 @@
 9. Select all methods with checkboxes
 10. Click on OK
 
-#JUNIT4 Tests: How to write a Test Method
+##How to write a Test Method
 In a JUnit Test you can use Asserts to return a sucess or fail value
 
 **Examle Test:**
