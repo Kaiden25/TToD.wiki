@@ -4,7 +4,7 @@
    3. Mark it as: Tests
    4. Press OK
 
-#JUNIT4 Tests: How to Create a Test
+#JUNIT4 Tests: How to Create a Test Class
 1. Click on Class definition (public class ...)
 2. Press Alt + Enter
 3. Click on "Create Test"
@@ -15,3 +15,14 @@
 8. Leave Destination Package blank
 9. Select all methods with checkboxes
 10. Click on OK
+
+#JUNIT4 Tests: How to write a Test Method
+In a JUnit Test you can use Asserts to return a sucess or fail Value
+
+Examle Test:
+    @Test
+    public void getItemSellPrice_returnsValue() {
+        Trader t = new Trader();
+        t.Name = "Mike";
+        Assert.assertTrue(t.Name == "Mike");
+    }
