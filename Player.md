@@ -6,13 +6,13 @@
 ##Variable
     `public int TimesCleared;`
 
-///Value Between 0-100
+    ///Value Between 0-100
     `public int Charisma;`
 
-///Current Floor in Dungeon
+    ///Current Floor in Dungeon
     `public int FloorCount;`
 
-private static Player ourInstance = new Player();
+    `private static Player ourInstance = new Player();`
 
 ##Methode
 
