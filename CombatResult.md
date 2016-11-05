@@ -1,0 +1,9 @@
+#CombatResult
+
+##Description
+
+
+##Variable
+
+
+##Methode
