@@ -12,7 +12,7 @@ The player attacks the enemy
 ###defense() : CombatResult
 The player tries to block the enemy attack, and reduces the given damage to him.
 ###usePotion(Item item) : CombatResult
-Player uses an item in combat
+Player uses an potion in combat
 ###flee() : CombatResult
 Player tries to escape from the fight, and returns to the village.
 ###getAttacked() : CombatResult
