@@ -15,5 +15,5 @@ Short description of the variable's function.
 
 ##Method
 
-###Methodename (i.E.attack()) : Return Value (i.E. CombatResult)
+###Methodename (i.E. attack()) : Return Value (i.E. CombatResult)
 Short description of the method's function.
