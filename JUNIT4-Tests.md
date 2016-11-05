@@ -21,18 +21,12 @@
 In a JUnit Test you can use Asserts to return a sucess or fail value
 
 ###Examle Test
-`@Test`
-
-`public void getTraderName_canSetName() {`
-
-  `Trader t = new Trader();`
-
-  `t.setName("Mike");`
-
-  `Assert.assertTrue(t.getName() == "Mike");`
-
-`}`
-
+    `@Test`
+    `public void getTraderName_canSetName() {`
+        `Trader t = new Trader();`
+        `t.setName("Mike");`
+        `Assert.assertTrue(t.getName() == "Mike");`
+    `}`
 
 ###Naming
 method_test (Example: getTraderName_canSetName)
