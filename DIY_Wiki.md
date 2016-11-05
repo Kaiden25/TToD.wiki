@@ -8,5 +8,10 @@ Where as the subtitle Method will show the definition of method's
 
 ##Variable
 
+###Variablename (i.E. CurrentEnemy) : Return Value (i.E. Enemy)
+Short description of the variable's function.
 
 ##Method
+
+###Methodename (i.E.attack()) : Return Value (i.E. CombatResult)
+Short description of the method's function.
