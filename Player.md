@@ -12,7 +12,6 @@
     ///Current Floor in Dungeon
     `public int FloorCount;`
 
-    `private static Player ourInstance = new Player();`
 
 ##Methode
 
