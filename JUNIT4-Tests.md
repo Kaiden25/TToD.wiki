@@ -7,7 +7,7 @@
 
 ##How to Create a Test Class
 1. Click on Class definition (public class ...)
-2. Press Alt + Enter
+2. Press Alt + Enter or [Ctrl]+[Shift]+[T]
 3. Click on "Create Test"
 4. Select Testing Library "JUnit 4"
    5. Click on "Fix" IF button is shown
