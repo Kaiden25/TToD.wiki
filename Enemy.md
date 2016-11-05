@@ -6,7 +6,6 @@
 ##Variable
     `public Types.Enemy Type;`
 
-
     `public Enemy EvolvesTo;`
 
 ##Methode
