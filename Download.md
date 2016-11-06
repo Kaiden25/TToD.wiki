@@ -7,5 +7,6 @@
 2. Type: `java -jar `
 3. Enter filepath of TTOD.jar, or drag it into the console.
 4. Press enter and have fun playing
+
 ###Video tutorial
 https://www.youtube.com/watch?v=MhwX8_ohOD8
