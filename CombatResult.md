@@ -5,25 +5,25 @@
 
 ##Variable
 
-    `public float PlayerLifeDifference;`
+###PlayerLifeDifference : float
+The Variable PlayerLifeDiference is used to calculate the damage the Player takes
 
 
-    `public float EnemyLifeDifference;`
+###EnemyLifeDifference : float
+The Variable EnemyLifeDifference is used to calculate the damage the Player takes
 
+###PlayerAction : Types.CombatActionResult
+The Variable PlayerAction determines which CombatActionResult is returned for the Player after the turn is concluded.
 
-    `public Types.CombatActionResult PlayerAction;`
+###EnemyAction : Types.CombatActionResult
+The Variable EnemyAction determines which CombatActionResult is returned for the enemy after the turn is concluded.
 
+###PlayerItemUsed : Item
+The Variable PlayerItemUsed determines if the Player used an Item.
 
-    `public Types.CombatActionResult EnemyAction;`
+###EnemyItemUsed : Item
+The Variable EnemyItemUsed determines if the enemy used an Item.
 
-
-    `public Item PlayerItemUsed;`
-
-
-    `public Item EnemyItemUsed;`
-
-
-    `public Boolean EnemyHadFirstHit;`
-
-
+###EnemyHadFirstHit: boolian
+The Variable EnemyHadFirstHit is used to determine the turn order
 
