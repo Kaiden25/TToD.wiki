@@ -9,4 +9,4 @@
 4. Press enter and have fun playing
 
 ###Video tutorial
-https://www.youtube.com/watch?v=MhwX8_ohOD8
+https://www.youtube.com/watch?v=m55kMBI1wqM
