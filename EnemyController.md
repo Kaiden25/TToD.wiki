@@ -59,10 +59,10 @@
                 `enemyToDefine.Life = enemyToDefine.MaxLife;`
                 `enemyToDefine.Defense = 200;`
                 `enemyToDefine.Attack = 200;`
-                `enemyToDefine.Inteligence = 10;`
+                `enemyToDefine.Inteligence = 100;`
                 `enemyToDefine.CritChance = 100;`
                 `enemyToDefine.BlockChance = 50;`
-                `enemyToDefine.Luck = 10;`
+                `enemyToDefine.Luck = 100;`
                 `enemyToDefine.Initiative = 15;`
                 `enemyToDefine.MaxItems = 5;`
                 `enemyToDefine.GEIL = 33;`
@@ -95,6 +95,20 @@
                 `enemyToDefine.Initiative = 35;`
                 `enemyToDefine.MaxItems = 15;`
                 `enemyToDefine.GEIL = 1000;`
+                `break;`
+            `case Lich:`
+                `enemyToDefine.Name = "Goran the Lich";`
+                `enemyToDefine.MaxLife = 1000;`
+                `enemyToDefine.Life = enemyToDefine.MaxLife;`
+                `enemyToDefine.Defense = 60;`
+                `enemyToDefine.Attack = 60;`
+                `enemyToDefine.Inteligence = 50;`
+                `enemyToDefine.CritChance = 50;`
+                `enemyToDefine.BlockChance = 50;`
+                `enemyToDefine.Luck = 15;`
+                `enemyToDefine.Initiative = 40;`
+                `enemyToDefine.MaxItems = 20;`
+                `enemyToDefine.GEIL = 2000;`
                 `break;`
             `default:`
                 `enemyToDefine.Name = "Steve";`
