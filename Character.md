@@ -1,7 +1,8 @@
 #Character
 
 ##Description
-
+This class is the parent-class for both the Player.java class,the Enemy.java class and the EnemyController.java class.
+It determines all attributes which are shared among these classes. 
 
 ##Variable
 
