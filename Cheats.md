@@ -4,10 +4,14 @@
 Cheatcode: **cn**
 
 Change player name.
+###Heal player
+Cheatcode: **heal**
+
+Heals the player.
 ###God mode
 Cheatcode: **tgm**
 
-All stats 300
+Player gets nearly invincible
 ###Add GEIL
 Cheatcode: **motherload**
 
