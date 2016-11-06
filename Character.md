@@ -65,7 +65,7 @@ The value of Weapon can be either 0 or 1.
 Items is an Arraylist which holds all items the character carries.
 The number of different items that are contained in Items must not exceed the value of MaxItem.
 
-##Methode
+##Method
 
 ###addItem : Item.item
 The Method addItem adds items to the arrraylist Items.
