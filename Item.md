@@ -9,12 +9,12 @@
 
     `public float Healing;`
 
-    /** The Items Defense
-    * Value between 0-100*/
+    `/** The Items Defense`
+    `* Value between 0-100*/`
     `public float Defense;`
 
-    /** The Items Attack
-    * Value between 0-100*/
+    `/** The Items Attack`
+    `* Value between 0-100*/`
     `public float Attack;`
 
     `public int MaxCount;`
