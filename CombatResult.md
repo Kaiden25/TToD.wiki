@@ -1,7 +1,7 @@
 #CombatResult
 
 ##Description
-This class holds the variables that are used to inform the Player about the result of his action.
+This class holds the variables that are used by the TUI(text-user-interface) to inform the Player about the result of his action.
 
 ##Variable
 
