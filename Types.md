@@ -10,7 +10,7 @@ The classes which use an enumerate variable of the Type type are the following: 
 ##Variables
 
 ###Trader : enum 
-`
+
 The enumerate variables in this list are used by the class Trader.java to define what a trader is by setting the smallest possible variable.
 
 ###TradeResult : enum
