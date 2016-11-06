@@ -6,60 +6,60 @@
 ##Variable
 
     /**The Character Name*/
-    `public String Name;`
+###Name : String
 
     /** The Characters current Life */
-    `public float Life;`
+###Life : float
 
     /** The max Character Life
      * Min Value = 1 */
-    `public float MaxLife;`
+###MaxLife : float
 
     /**T he Character Defense
      * Value between 1-100*/
-    `public float Defense;`
+###Defense : float
 
     /** The Character Attack
      * Value between 1-100*/
-    `public float Attack;`
+###Attack : float
 
     /** The Character Inteligence
      * Value between 1-100*/
-    `public float Inteligence;`
+###Inteligence : float
 
     /** The Character Critical Hit Chance
      * Value between 1-100*/
-    `public float CritChance;`
+###CritChance : float
 
     /** The Character Blocking Chance
      * Value between 1-100*/
-    `public float BlockChance;`
+###BlockChance : float
 
     /** The Character Luck Value
      * Value between 1-100*/
-    `public float Luck;`
+###Luck : float
 
     /** The Character Speed
      * Value between 1-100*/
-    `public int Initiative;`
+###Initiative : int
 
     /** The Characters maximum of Items
      * Min Value = 0*/
-    `public int MaxItems;`
+###MaxItems : int
 
      /** The Money of the Character
      * Min Value = 0*/
-    `public float GEIL;`
+###GEIL : float
 
     /** The current Armor of the Character */
-    `public Item Armor;`
+###Armor : Item
 
     /** The current Weapon of the Character */
-    `public Item Weapon;`
+###Weapon : Item
 
     /** The current Items the character has
      * Can't be higher than MaxItems*/
-    `public ArrayList<Item> Items;`
+###Items : ArrayList
 
 
 
@@ -67,54 +67,19 @@
 
     /** Savely adds item to character
      * returns false if item wasn't addable */
-    `public boolean addItem(Item item){`
-        `if (Items.size() < MaxItems){`
-            `Items.add(item);`
-            `return true;`
-        `}`
-        `else`
-            `return false;`
-    `}`
+###addItem : Item.item
 
     /** Savely removes an item from the Character
      * returns false if the item wasn't removable */
-    `public boolean removeItem(Item item){`
-        `if(Items.contains(item)){`
-            `Items.remove(item);`
-            `if(Armor == item)`
-                `Armor = null;`
-            `if(Weapon == item)`
-                `Weapon = null;`
-            `return true;`
-        `}`
-        `else`
-            `return false;`
-    `}`
+###removeItem : Item.item
 
     /** Savely sets Armor of the Character
      * returns false if adding wasn't possible */
-    `public boolean setArmor(Item item){`
-        `if (item.Type == Types.ItemType.Armor && Items.contains(item)){`
-            `Armor = item;`
-            `return true;`
-        `}`
-        `else`
-            `return false;`
-    `}`
+###setArmor : Item.Armor
 
     /** Savely sets the Weapon of the Character
      * returns false if adding wasn't possible */
-    `public boolean setWeapon(Item item){`
-        `if (item.Type == Types.ItemType.Sword && Items.contains(item)){`
-            `Armor = item;`
-            `return true;`
-        `}`
-        `else`
-            `return false;`
-    `}`
+###setWeapon : Item.Weapon
 
     /** Savely sets MaxLife */
-    `public void setMaxLife(float maxLife){`
-        `MaxLife = maxLife;`
-        `Life = MaxLife;`
-    `}`
+###setMaxLife : MaxLife
