@@ -1,7 +1,7 @@
 #Dungeon
 
 ##Description
-
+This class is used to define the enemy a Player can encounter.
 
 ##Variable
 
