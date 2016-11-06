@@ -66,8 +66,6 @@ The number of different items that are contained in Items must not exceed the va
 
 ##Methode
 
-    /** Savely adds item to character
-     * returns false if item wasn't addable */
 ###addItem : Item.item
 The Method addItem adds items to the arrraylist Items.
 
