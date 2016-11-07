@@ -4,16 +4,17 @@
 
 
 ##Variable
-    `public Types.Enemy Type;`
 
-    `public Enemy EvolvesTo;`
+###Type : Types.Enemy
+This Variable saves what type of enemy the Player is facing.
 
-##Methode
+###EvolvesTo : Types.Enemy
+
+##Method
  
-    `public Types.Enemy getType() {`
-        `return Type;`
-    `}`
+###getType() : Types.Enemy
+This method retrieves the type of enemy the Player is facing.
 
-    `public void setType(Types.Enemy type) {`
-        `Type = type;`
-    `}`
+###setType(Types.Enemy type) : Types.Enemy
+This method sets the type of enemy the Player is facing.
+
