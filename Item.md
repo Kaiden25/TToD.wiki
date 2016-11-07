@@ -1,28 +1,30 @@
 #Item
 
 ##Description
-
+This class is used to determine which variables are used to define items.
 
 ##Variable
 
-    `public String Name;`
+###Name : String
+The String Name is used to define the names of all items.
 
-    `public float Healing;`
+###Healing : float
+The variable Healing of the type float is used to determine the Healing value of an item, which is later used to calculate Health regained. The value of Healing must be between 1 and 100.
 
-    `/** The Items Defense`
-    `* Value between 0-100*/`
-    `public float Defense;`
+###Defence : float
+The variable Defence of the type float is used to determine the defence value of an item, which is later used to calculate damage taken. The value of Defence must be between 1 and 100.
 
-    `/** The Items Attack`
-    `* Value between 0-100*/`
-    `public float Attack;`
+###Attack : float
+The variable Attack of the type float is used to determine the attack value of an item, which is later used to calculate damage dealt. The value of Attack must be between 1 and 100.
 
-    `public int MaxCount;`
+###MaxCount : int
+This variable of type int determines how many of a single item a Player is allowed to posses at any given time.
 
-    `public Types.ItemType Type;`
+###Type : Types.ItemType
+This variable determines which type the item belongs to.
 
-    `public float Value;`
+###Value : float
+This variable determines the value an item has during trade.
 
-    `public boolean IsCombatItem;`
-
-##Methode
+###IsCombatItem : boolean
+This variable is used to check if an item is allowed to be used in combat.
