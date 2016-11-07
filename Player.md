@@ -1,21 +1,18 @@
 #Player
 
 ##Description
-
+This class is used to determine which variables are used as Playerstats.
 
 ##Variable
-    `public int TimesCleared;`
+###TimesCleared : int
+The variable tracks how many times the tower has been cleared.
 
-    ///Value Between 0-100
-    `public int Charisma;`
+###Charisma : int
+Charisma is a Value between 1 and 100. Charisma is used to determine the sell-/buy-price of an item.
 
-    ///Current Floor in Dungeon
-    `public int FloorCount;`
+###FloorCount : int
+This variable records which floor has been reached.
 
-
-##Methode
-
-    `public static Player getOurInstance() {`
-        `if(ourInstance == null){`
-        `ourInstance = new Player();`
-    `}`
+##Method
+###getOurInstance() : Player
+This method calls a  singleton of the class player.java.
