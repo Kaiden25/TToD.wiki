@@ -29,6 +29,5 @@ This variable checks if a floor-boss has been defeated and if not the floor abov
 ###nextCombat() : Combat
 This method checks how many battles have been fought, if the floor-boss has to appear or if the next floor has to be unlocked.
 
-    `/** Decides if the player is alowed to leave the dungeon */`
 ###canLeave() : boolean
 This method verifies if the Player is allowed to leave the tower before clearing a floor completelly.
