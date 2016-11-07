@@ -12,3 +12,6 @@ https://www.youtube.com/watch?v=m55kMBI1wqM
 
 ##Important!!!
 The latest version of java has to be installed on your device. Otherwise the Tower of Doom might not work.
+
+Here a link to the newest version:
+[https://www.java.com/en/download/](https://www.java.com/en/download/)
