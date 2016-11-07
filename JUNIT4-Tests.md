@@ -20,7 +20,7 @@
 ##How to write a Test Method
 In a JUnit Test you can use Asserts to return a sucess or fail value
 
-###Examle Test
+###Example Test
     `@Test`
     `public void getTraderName_canSetName() {`
         `Trader t = new Trader();`
