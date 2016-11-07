@@ -1,17 +1,17 @@
 #Game
 
 ##Description
-
+This class holds all information regarding the Town and the method's concerning specific action the Player can take in the town.
 
 ##Variable
 
-    `/** The Town */`
-    `public Town Town;`
+###Town : Town
+This variable hold all information concerning Town.
 
-    `/** The Dungeon */`
-    `public Dungeon Dungeon;`
+###Dungeon : Dungeon
+This variable hold all information concerning Dungeon.
 
-##Methode
+##Method
 
     `/** Initializes everything needed to start a new game */`
     `public void startNewDefaultGame(){`
