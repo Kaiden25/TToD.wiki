@@ -16,7 +16,7 @@ The total ammount of GEIL(Money) the trader has.
 ###Name : String
 The name of the trader.
 ###Charisma : int
-Charisma is a Value between 1 and 100. Charisma is used to determin the sell-/buy-price of an item. 
+Charisma is a Value between 1 and 100. Charisma is used to determine the sell-/buy-price of an item. 
 ##Methods
 ###buyItem(Item item): Types.TradeResult
 Adds the given Item to the player if he has enought money to aford it.
