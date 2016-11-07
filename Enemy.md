@@ -1,7 +1,7 @@
 #Enemy
 
 ##Description
-
+This class is used to determine which variables are used as enemy stats.
 
 ##Variable
 
