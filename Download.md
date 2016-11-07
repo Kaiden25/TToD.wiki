@@ -3,10 +3,9 @@
 [The Tower of Doom Download (Alpha v.0.0.1)](https://github.com/Kaiden25/TToD/blob/master/Download/TTOD.jar?raw=true)
 ##How to run the file
 ###Text tutorial
-1. Open
-2. Type: `java -jar `
-3. Enter filepath of TTOD.jar, or drag it into the console.
-4. Press enter and have fun playing
+1. Open the CMD by typeing "cmd" into the windows search.
+2. Type: `java -jar [FILEPATH]` (Note: [FILEPATH] is the relative path to where TTOD.jar is on your system)
+3. Press enter and have fun playing
 
 ###Video tutorial
 https://www.youtube.com/watch?v=m55kMBI1wqM
