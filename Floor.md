@@ -1,7 +1,7 @@
 #Floor
 
 ##Description
-
+This class holds all floor relevant information and the method's on how to handle floor-specific tasks.
 
 ##Variable
 
