@@ -5,48 +5,30 @@
 
 ##Variable
 
-    `public String FloorName;`
+###FloorName : String
+This variable holds Name which has been assigned to the corresponding Floor.
 
-    `/** Defines the possible enemies in the floor*/`
-    `public ArrayList<Enemy> PossibleEnemies;`
-
-    `/** Defines the Boss of the floor */`
-    `public Enemy Boss;`
-
-    `/** Defines the count of finished battles */`
-    `public int FinishedBattles;`
-
-    `/** Defines the floornumber of the current floor */`
-    `public int FloorNumber;`
-
-    `/** Defines if fight against the boss was fought */`
-    `public boolean SealIsActivated;`
+###PossibleEnemies : ArrayList<Enemy>
+This variable holds a list of list of all enemy's on a specific floor
 
 
-##Methode
+###Boss : Enemy 
+This variables hold the information on what the floors boss is and what stats this boss has.
 
-    `public Combat nextCombat(){`
-        `FinishedBattles++;`
-        `if(FinishedBattles <= 5)`
-            `return new Combat(PossibleEnemies.get(new Random().nextInt((PossibleEnemies.size()))).cloneEnemy());`
-        `else{`
-            `SealIsActivated = false;`
-            `return new Combat(Boss);`
-        `}`
-    `}`
+###FinishedBattles : int 
+This variable tracks how many battles have been concluded on a specific floor.
+
+###FloorNumber : int
+This variable records the number of the floor the Player has ascended to.
+
+###SealIsActivated : boolean
+This variable checks if a floor-boss has been defeated and if not the floor above it can't be reached.
+
+##Method
+
+###nextCombat() : Combat
+This method checks how many battles have been fought, if the floor-boss has to appear or if the next floor has to be unlocked.
 
     `/** Decides if the player is alowed to leave the dungeon */`
-    `public boolean canLeave(){`
-        `if(new Random().nextBoolean()){`
-            `if(FinishedBattles < 3 || Player.getOurInstance().Luck < 70){`
-                `if(new Random().nextBoolean())`
-                    `return false;`
-                `else`
-                    `return true;`
-            `}`
-            `else`
-                `return true;`
-        `}`
-        `else`
-            `return false;`
-    `}`
+###canLeave() : boolean
+This method verifies if the Player is allowed to leave the tower before clearing a floor completelly.
