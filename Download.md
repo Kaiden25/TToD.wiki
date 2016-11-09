@@ -1,6 +1,6 @@
 #Download
 ##File
-[The Tower of Doom Download (Alpha v.0.0.1)](https://github.com/Kaiden25/TToD/blob/master/Download/TTOD.jar?raw=true)
+[The Tower of Doom Download (Alpha v.0.0.2)](https://github.com/Kaiden25/TToD/blob/master/Download/TTOD.jar?raw=true)
 ##How to run the file
 ###Text tutorial
 1. Open the CMD by typeing "cmd" into the windows search.
