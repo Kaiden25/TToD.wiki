@@ -19,3 +19,5 @@ Every Round the player and the enemy do one movement.
 The Tower of Doom is an Text RPG developed by Michael van der Heide, Enrico Chatelin and Paolo Stieger.
 
 This Project was developed for educational purposes at the [Technical vocational school Zurich (TBZ)](http://tbz.ch/).
+##Download
+[Download (Current Version)](https://github.com/Kaiden25/TToD/wiki/Download).
