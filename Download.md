@@ -8,7 +8,7 @@
 3. Press enter and have fun playing
 
 ###Video tutorial
-https://www.youtube.com/watch?v=m55kMBI1wqM
+[![A Video Tutorial](https://img.youtube.com/vi/m55kMBI1wqM/0.jpg)](https://www.youtube.com/watch?v=m55kMBI1wqM)
 
 ##Important!!!
 The latest version of java has to be installed on your device. Otherwise the Tower of Doom might not work.
