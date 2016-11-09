@@ -1,6 +1,6 @@
 #Download
 ##File
-[The Tower of Doom Download (Alpha v.0.0.2)](https://github.com/Kaiden25/TToD/blob/master/Download/TTOD.zip?raw=true)
+[The Tower of Doom Download (Alpha v.0.0.3)](https://github.com/Kaiden25/TToD/blob/master/Download/TTOD.zip?raw=true)
 
 ###Important!!!
 The latest version of java has to be installed on your device. Otherwise the Tower of Doom might not work.
