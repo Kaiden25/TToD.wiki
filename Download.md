@@ -9,5 +9,5 @@ Here a link to the newest version:
 [https://www.java.com/en/download/](https://www.java.com/en/download/)
 ##How to run the file
 1. Extract the files in the TTOD.zip archive.
-2. Make sure that both files (TTODrun.bat nad TTOD.jar are in the same directory).
+2. Make sure that both files (TTODrun.bat and TTOD.jar) are in the same directory.
 3. Execute TTODrun.bat and have fun playing
