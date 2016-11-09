@@ -1,7 +1,7 @@
 #Download
 ##File
 [The Tower of Doom Download (Alpha v.0.0.2)](https://github.com/Kaiden25/TToD/blob/master/Download/TTOD.jar?raw=true)
-
+[[The Tower of Doom launcher|https://github.com/Kaiden25/TToD/blob/master/Download/TTODrun.bat?raw=true]]
 [The Tower of Doom launcher](https://github.com/Kaiden25/TToD/blob/master/Download/TTODrun.bat?raw=true) 
 This file will allow you to skip the steps bellow as long as both the above files are in the same directory.
 
