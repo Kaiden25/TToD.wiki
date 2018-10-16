@@ -16,7 +16,7 @@ The Combat-System is round based. In every round the player can **attack**, use 
 
 Every Round the player and the enemy do one movement.
 ###Developers
-The Tower of Doom is an Text RPG developed by Michael van der Heide, Enrico Chatelin and Paolo Stieger.
+The Tower of Doom is an Text RPG developed by consoleArgonaut, Enrico Chatelin and Paolo Stieger.
 
 This Project was developed for educational purposes at the [Technical vocational school Zurich (TBZ)](http://tbz.ch/).
 ##Download
